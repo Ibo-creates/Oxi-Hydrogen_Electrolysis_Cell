@@ -1,8 +1,9 @@
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-19 at 6 32 58 PM" src="https://github.com/user-attachments/assets/dd4c1999-1ac6-431b-9df9-bee9b0f86e23" />
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-19 at 6 17 46 PM" src="https://github.com/user-attachments/assets/d30aed46-9925-4915-961c-376bfa099df9" />
+
 # Oxy-Hydrogen Electrolysis Cell
 
 An oxy-hydrogen (HHO) gas generator based on the principle of water electrolysis.
+
+<img width="739" height="1600" alt="WhatsApp Image 2026-12-19 at 6 32 58 PM" src="https://github.com/user-attachments/assets/dd4c1999-1ac6-431b-9df9-bee9b0f86e23" />
 
 ## Project Overview
 
