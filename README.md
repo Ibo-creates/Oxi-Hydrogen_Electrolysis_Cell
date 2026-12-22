@@ -11,6 +11,7 @@ Although this project didn't go as expected, it helped me develop a much better 
 ## Principle of Operation
 
 When voltage is give to an anode and cathode submerged in water which contains ions, e.g dissolving NAOH or baking soda give you an ionic solution. Theres a transfer of electrons between the anode and cathode forming 2 hyrdogen and one oxyegen atom. When this composition is lit together, it releases an enormous amount of enegry, making a sharp "Pop" sound.
+<img width="551" height="428" alt="image" src="https://github.com/user-attachments/assets/c7696073-4c9e-409c-aa49-7bfd57ca930d" />
 
 ## Hardware 
 
