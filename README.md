@@ -10,17 +10,7 @@ Although this project didn't go as expected, it helped me develop a much better 
 
 ## Principle of Operation
 
-Electrolysis is a process in which electrical energy drives a chemical reaction. When an electric potential is applied across electrodes in an electrolyte, water undergoes electrochemical reactions, producing hydrogen and oxygen.
-
-The overall reaction is:
-
-\[
-2H_2O(l) \rightarrow 2H_2(g) + O_2(g)
-\]
-
-An electrolyte provides ions that allow electrical current to flow through the solution. The resulting gases are hydrogen and oxygen in a 2:1 volume ratio.
-
-The combination is known as oxy-hydrogen gas (HHO).
+When voltage is give to an anode and cathode submerged in water which contains ions, e.g dissolving NAOH or baking soda give you an ionic solution. Theres a transfer of electrons between the anode and cathode forming 2 hyrdogen and one oxyegen atom. When this composition is lit together, it releases an enormous amount of enegry, making a sharp "Pop" sound.
 
 ## Hardware 
 
